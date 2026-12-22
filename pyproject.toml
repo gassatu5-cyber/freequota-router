@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "freequota-router"
+version = "0.1.0"
+description = "One OpenAI-compatible endpoint that falls back across free-tier AI providers when quota runs out"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["llm", "router", "free-tier", "openai-compatible", "fallback", "quota"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.scripts]
+freequota-router = "freequota_router.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/gassatu5-cyber/freequota-router"
+Issues = "https://github.com/gassatu5-cyber/freequota-router/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
